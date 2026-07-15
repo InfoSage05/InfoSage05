@@ -165,14 +165,6 @@ $ git log --oneline --author=InfoSage05 --since="2026-04-01"
 }
 ```
 
----
-
-## 📊 `~$ gh stats`
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=InfoSage05&show_icons=true&theme=transparent&title_color=33ff00&icon_color=33ff00&text_color=9ca3af&hide_border=true&border_radius=8" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=InfoSage05&layout=compact&theme=transparent&title_color=33ff00&text_color=9ca3af&hide_border=true&border_radius=8" alt="Top Languages" />
-</div>
 
 ---
 
